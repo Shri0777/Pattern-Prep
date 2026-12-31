@@ -11,9 +11,12 @@ void main(){
 		for(int j = 0; j < k; j++){
 			marks = sc.nextInt();
 			sum += marks;
-			System.out.print(marks + ", ");
+			System.out.print(marks);
+			if(j < k-1){
+				System.out.print(", ");
+			}
 		}
 		double avg = (double) sum / k;
-		System.out.printf("(avg %.2f)%n", avg);
+		System.out.printf(" (avg %.2f)%n", avg);
 	}
 }
